@@ -4244,19 +4244,23 @@ GERAL_POR_POSICAO = {
         "<b>o bloco 2 está no verso, um por posição</b>.",
     "aquecimento_titulo": "Preparação geral — 20 minutos, todos juntos, uma volta só",
     "aquecimento_nota": "Quinze exercícios, 40 s cada, troca imediata. É "
-                        "ativação, não treino: carga mínima.",
+                        "ativação, não treino: carga mínima. <b>Os três em "
+                        "negrito são novos</b> — o verso diz o que entrou no "
+                        "lugar de quê, e por quê.",
     "aquecimento_cab": ["SEGMENTO", "OS TRÊS EXERCÍCIOS", "MATERIAL"],
     "aquecimento_larguras": [0.21, 0.58, 0.21],
     "aquecimento": [
         ["<b>Ombro</b>", "rotação externa com band &middot; serrátil no disco "
-         "&middot; peitoral na polia", "band, disco, polia"],
+         "&middot; <b>extensão de ombro na polia com o outro braço no gesto do "
+         "ataque</b>", "band, disco, polia"],
         ["<b>Joelho</b>", "agachamento unipodal no disco &middot; monster walk "
          "&middot; extensão terminal na polia", "disco, band, polia"],
         ["<b>Quadríceps<br/>e flexor de quadril</b>", "afundo com pé de trás no "
-         "disco &middot; step-up com band &middot; flexão de quadril na polia",
-         "disco, band, polia"],
-        ["<b>Panturrilha</b>", "panturrilha unipodal no disco &middot; saltitos "
-         "só de tornozelo &middot; flexão plantar isométrica 20 s", "disco"],
+         "disco &middot; step-up com band &middot; <b>flexão de quadril na polia, "
+         "acima de 90° e rápida</b>", "disco, band, polia"],
+        ["<b>Panturrilha<br/>e tibial</b>", "panturrilha unipodal no disco "
+         "&middot; saltitos só de tornozelo &middot; <b>dorsiflexão resistida "
+         "com mini band, 15 cada pé</b>", "disco, band"],
         ["<b>Core dinâmico</b>", "Pallof antirrotação em pé &middot; prancha no "
          "disco com toque &middot; rotação rápida na polia", "polia, disco"],
     ],
@@ -4335,19 +4339,24 @@ GERAL_POR_POSICAO = {
         ("espaco", 2),
         ("h", "Duas coisas sobre o desenho do dia"),
         ("notas", [
-            ("Por que a força pura fica no fim", "Você pediu a fadiga final com "
-             "o corpo já preparado, e é isso que a ordem entrega: quando o "
-             "agachamento chega, o quadril foi ativado, o joelho estabilizado e "
-             "o sistema nervoso já passou por salto e mudança de direção. <b>Em "
-             "troca, 85% aqui é mais pesado do que 85% no começo</b> — se as 4 "
-             "repetições não saírem limpas, tire 5 kg e siga. O objetivo do "
-             "último bloco é coordenação intramuscular, não recorde."),
-            ("Só 33 contatos de salto, e isso é de propósito", "Contra as 45 a "
-             "140 de uma semana, hoje é pouco — porque o alvo não é volume de "
-             "salto, é <b>qualidade de aterrissagem</b>. Vinte aterrissagens bem "
-             "feitas valem mais que cem repetições com o joelho entrando. <b>Esta "
-             "sessão cabe em qualquer dia da semana</b>, inclusive em semana de "
-             "jogo, desde que o bloco de força saia."),
+            ("Por que a força pura fica no fim", "Quando o agachamento chega, o "
+             "corpo já passou por ativação, salto e mudança de direção — a "
+             "fadiga final que você pediu. <b>Em troca, 85% aqui é mais pesado "
+             "que 85% no começo:</b> se as 4 não saírem limpas, tire 5 kg."),
+            ("Só 33 contatos de salto, de propósito", "Contra as 45 a 140 de "
+             "uma semana é pouco, porque o alvo não é volume de salto, é "
+             "<b>qualidade de aterrissagem</b>. <b>A sessão cabe em qualquer dia "
+             "da semana</b>, jogo incluído, desde que o bloco de força saia."),
+            ("Os três novos da preparação", "<b>Extensão de ombro na polia:</b> "
+             "um braço puxa o cabo de cima para baixo e para trás enquanto <b>o "
+             "outro faz o gesto do ataque no ar, sem carga</b>, 8 de cada lado. "
+             "O lado que puxa treina o <b>freio do braço</b>, que desacelera o "
+             "ombro depois da batida — e entrou no lugar do cruzamento de "
+             "peitoral, que não se perde: o peitoral trabalha no braço do gesto. "
+             "<b>Dorsiflexão com mini band:</b> a panturrilha tinha três flexões "
+             "plantares e nenhuma dorsiflexão, e o tibial anterior é quem freia "
+             "o pé na aterrissagem. <b>Flexão de quadril:</b> mudou a instrução "
+             "— acima de 90° e rápida, como a perna volta na aproximação."),
         ]),
         ("espaco", 1),
     ],
