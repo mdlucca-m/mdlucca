@@ -4644,20 +4644,22 @@ MICRO_C = {
 ESTAB_ACEL_LEVANTAR = {
     "arquivo": "ELASE-estabilizar-acelerar-levantar.pdf",
     "meta_titulo": "ELASE - Estabilizar, acelerar, levantar",
-    "meta_assunto": "Doze dos 24 exercicios em tres blocos de quatro, em sequencia",
+    "meta_assunto": "Tres blocos de quatro, com o bloco B separado por posicao",
     "titulo": "Estabilizar, acelerar, levantar",
-    "titulo_verso": "Como se faz, e com que carga",
-    "protocolo": "Três blocos de quatro, em sequência &nbsp;&middot;&nbsp; 11 "
-                 "rodadas &nbsp;&middot;&nbsp; tirados do bloco de 24",
+    "titulo_verso": "O bloco B, posição por posição",
+    "protocolo": "Três blocos de quatro, em sequência &nbsp;&middot;&nbsp; A e C "
+                 "comuns, <b>B da sua posição</b> &nbsp;&middot;&nbsp; 11 rodadas",
     "rotulo_carga": "CARGA",
     "larguras": [186, 50, 48, 46],
     "numerar": False,
     "abertura":
-        "<b>Doze dos 24, em três blocos de quatro.</b> Dentro do bloco não há "
-        "descanso: <b>cada “série” é uma rodada do bloco inteiro</b>. A ordem é "
-        "a rampa que você pediu — <b>A estabiliza, B acelera, C levanta</b>.",
+        "<b>Separei o bloco B, que é onde a posição realmente aparece.</b> A e C "
+        "ficam comuns: prancha e stiff unipodal são iguais para todos, e "
+        "agachamento é agachamento — dividir a base de força por posição só a "
+        "fragmentaria. <b>O que muda por função é como cada um acelera, salta e "
+        "freia</b>, e isso é o bloco B. Dentro do bloco não há descanso.",
     "aquecimento_titulo": "Aquecimento — 13 minutos; o bloco A já é meio aquecimento",
-    "aquecimento_nota": "40 contatos de salto e três barras pesadas no fim.",
+    "aquecimento_nota": "Entre 48 e 72 contatos de salto, conforme a posição.",
     "aquecimento_cab": ["O QUE", "QUANTO", "OBSERVAÇÃO"],
     "aquecimento": [
         ["Bicicleta ou corda, mobilidade de tornozelo, quadril e torácica, "
@@ -4675,20 +4677,14 @@ ESTAB_ACEL_LEVANTAR = {
          "estabilização &middot; mini band no punho — ver o verso",
          "3 × 6", "segue", "leve"),
         ("A4. Salto unipodal com rotação",
-         "pliometria &middot; sai de um pé, cai nos dois, 4 cada lado",
+         "pliometria &middot; sai de um pé, cai nos dois",
          "3 × 4", "2 min", "corpo"),
-        ("B1. Búlgaro com antirrotacional",
-         "potência &middot; 5 cada perna, subida rápida",
-         "4 × 5", "segue", "média"),
-        ("B2. Hip thrust rápido com carga",
-         "potência &middot; a subida é rápida, a extensão é completa",
+        ("B1. Hip thrust rápido com carga",
+         "potência &middot; comum a todos — sobe rápido, estende tudo",
          "4 × 5", "segue", "pesada"),
-        ("B3. Salto de bloqueio sobre a bola",
-         "pliometria &middot; a bola no chão — ver o verso",
-         "4 × 4", "segue", "leve"),
-        ("B4. Pliometria de braço com halteres",
-         "potência &middot; 6, muda o eixo a cada rodada",
-         "4 × 6", "2,5 min", "leve"),
+        ("B2 a B4 — DA SUA POSIÇÃO",
+         "potência, velocidade e salto da função &mdash; ver o verso",
+         "4 ×", "2,5 min", "verso"),
         ("C1. Agachamento profundo",
          "força pura &middot; desce fundo e inverte sem pausa",
          "4 × 4", "segue", "80%"),
@@ -4703,60 +4699,73 @@ ESTAB_ACEL_LEVANTAR = {
          "4 × 8", "3 min", "pesada"),
     ],
     "nota_tabela":
-        "<b>Agachamento, stiff e supino saem da tabela de 1RM; a carga dos "
-        "outros nove está no verso.</b> <b>“Segue” é sem descanso.</b> <b>75 a "
-        "85 min, 40 contatos de salto.</b> <b>Versão de 60 min:</b> 3 rodadas em "
-        "B e em C.",
+        "<b>Agachamento, stiff e supino saem da tabela de 1RM.</b> <b>“Segue” é "
+        "sem descanso</b> — o relógio só anda no quarto exercício do bloco. "
+        "<b>75 a 85 min.</b> <b>Versão de 60 min:</b> 3 rodadas em B e em C. A "
+        "carga dos que não têm tabela está na caixa verde do verso.",
     "verso": [
-        ("h", "Os quatro que precisam de instrução"),
-        ("grade", ["EXERCÍCIO", "COMO SE FAZ", "O ERRO QUE APARECE"], [
-            ["<b>A2. Prancha lateral com<br/>flexão de quadril e remada</b>",
-             "prancha lateral no antebraço; a perna de cima <b>flexiona o quadril "
-             "à frente</b> e volta, e ao mesmo tempo a mão livre rema fechado na "
-             "polia baixa. Oito ciclos, depois troca.",
-             "o quadril de baixo cai quando o braço puxa — se cair, acabou a série"],
-            ["<b>A3. Stiff unipodal no disco<br/>com mini band no punho</b>",
-             "numa perna sobre o disco, a band entre os punhos. Desce em stiff "
-             "<b>mantendo a band esticada</b>: isso obriga a adução de ombro e "
-             "trava a escápula enquanto o quadril dobra.",
-             "soltar a tensão da band na descida; o ombro sobe e vira só stiff"],
-            ["<b>B3. Salto de bloqueio<br/>sobre a bola suíça</b>",
-             "a bola fica <b>no chão, como obstáculo</b>: salta de bloqueio "
-             "passando por cima dela, com halteres leves para carregar o braço do "
-             "ataque. A bola define a altura mínima.",
-             "<b>subir em cima da bola</b> — não é isso que está prescrito, e não "
-             "recomendo: é queda sem ganho"],
-            ["<b>B4. Pliometria de braço<br/>com mudança de eixo</b>",
-             "arremesso ou flexão explosiva com halteres leves, <b>mudando o "
-             "plano a cada rodada</b>: à frente, diagonal alta, e acima da "
-             "cabeça. Seis por rodada.",
-             "carga alta: aqui o halter leve é que permite o braço acelerar"],
-        ], [0.26, 0.44, 0.30]),
+        ("h", "Bloco B — B1 é comum; B2, B3 e B4 são da sua posição"),
+        ("grade", ["POSIÇÃO", "B2", "B3", "B4"], [
+            ["<b>Líbero</b>",
+             "búlgaro com antirrotacional, 5 cada perna — potência de perna sem "
+             "volume de salto",
+             "deslocamento baixo lateral com troca de direção <b>ao comando</b>, "
+             "15 s por rodada",
+             "6 saltos laterais baixos e rápidos para cada lado, <b>base ampla "
+             "na aterrissagem</b>"],
+            ["<b>Central</b>",
+             "deslocamento de bloqueio de 3 m com passo cruzado, 6 idas",
+             "<b>duas séries de 3 saltos de bloqueio seguidos</b> por cima da "
+             "bola, sem pausa dentro de cada três",
+             "6 arremessos de braço <b>acima da cabeça</b> com halteres leves — "
+             "o gesto do bloqueio"],
+            ["<b>Levantador</b>",
+             "búlgaro com antirrotacional, 5 cada perna",
+             "corrida curta de 4 m com <b>parada brusca e giro de 180°</b>, 6 "
+             "vezes — acelerar e frear é o exercício",
+             "6 saltos com <b>rotação de 90° no ar</b> e aterrissagem parada"],
+            ["<b>Ponteiro</b>",
+             "aproximação de ataque de 3 passos com <b>travagem no último</b>, "
+             "6 aproximações sem saltar",
+             "6 saltos de ataque com <b>aterrissagem unipodal alternada</b>",
+             "6 arremessos de braço na <b>diagonal alta</b> com halteres leves"],
+            ["<b>Oposto</b>",
+             "aproximação de fundo de 4 passos, saída horizontal virando "
+             "vertical, 6 vezes",
+             "6 saltos de ataque com <b>rotação de tronco no ar</b> e "
+             "aterrissagem nos dois pés",
+             "6 arremessos na diagonal alta, com halter <b>um pouco mais "
+             "pesado</b> que o do ponteiro"],
+        ], [0.14, 0.29, 0.29, 0.28]),
         ("espaco", 2),
         ("caixa", "<b>A carga dos que não têm tabela.</b> <b>Antirrotacionais "
-                  "(A1, A2, B1):</b> a maior com que o tronco não gira nada. "
-                  "<b>A3:</b> a maior com que você não apoia o pé de trás. "
-                  "<b>B2 hip thrust:</b> a maior com que as 5 sobem rápido até a "
-                  "extensão completa — e, na última rodada, com um pé só. "
-                  "<b>B3 e B4:</b> leve, porque ali quem manda é a velocidade. "
-                  "<b>C4 remada:</b> a maior com que o tronco fica parado nas 8.",
+                  "(A1, A2 e o búlgaro):</b> a maior com que o tronco não gira "
+                  "nada. <b>A3:</b> a maior com que você não apoia o pé de trás; "
+                  "a mini band entre os punhos fica <b>esticada o tempo todo</b>, "
+                  "o que trava a escápula enquanto o quadril dobra. <b>B1 hip "
+                  "thrust:</b> a maior com que as 5 sobem rápido até a extensão "
+                  "completa, e na última rodada com um pé só. <b>Arremessos e "
+                  "saltos:</b> leve — ali quem manda é a velocidade. <b>C4:</b> "
+                  "a maior com que o tronco fica parado nas 8.",
                   VERDE_CLARO, VERDE),
         ("espaco", 2),
-        ("h", "Duas coisas sobre esta montagem"),
+        ("h", "Duas coisas sobre a separação"),
         ("notas", [
-            ("Por que estes 12 e não outros", "Procurei fechar o equilíbrio da "
-             "sessão: <b>dois de empurrar, dois de puxar, três dobras de "
-             "quadril, dois de agachar, duas pliometrias e dois "
-             "antirrotacionais</b>. Os 12 que ficaram de fora — pistol, swing, "
-             "canivete, lombar, pull over, aceleração no banco, o afundo dos "
-             "levantadores e os demais — <b>continuam prescritos nas fichas micro "
-             "A, B e C</b>, que cobrem os 24 inteiros."),
-            ("O bloco C é pesado e vem no fim", "Quatro barras a 80-85% depois de "
-             "sete exercícios. <b>Essas porcentagens valem com o corpo descansado; "
-             "aqui elas pesam mais</b> — se as 4 repetições não saírem limpas, "
-             "tire 5 kg e siga. O alvo do bloco C é qualidade de força, não "
-             "recorde; para recorde existe a <i>Buscar o recorde</i>, onde o "
-             "máximo vem primeiro."),
+            ("Por que A e C não se separam", "A base de força e a estabilização "
+             "são as mesmas para as cinco funções — o líbero precisa de "
+             "agachamento tanto quanto o oposto, e <b>separar a carga por "
+             "posição só diluiria o estímulo sem ganho específico nenhum</b>. O "
+             "que distingue um central de um ponteiro não é quanto agacham: é o "
+             "pé que sai primeiro, a direção em que aceleram e a altura em que o "
+             "braço trabalha. Tudo isso está no B."),
+            ("O volume de salto muda com a posição", "O bloco A dá <b>24 "
+             "contatos para todos</b>. No B, o <b>líbero</b> soma 48 saltos "
+             "baixos e os outros quatro somam 24 altos cada — total de <b>72 "
+             "para o líbero e 48 para os demais</b>. <b>É diferente de "
+             "propósito:</b> o líbero salta muitas vezes e muito baixo no jogo, "
+             "o atacante salta menos vezes e mais alto. Se alguém chegar com "
+             "dor no joelho, reduza a linha dele no verso, não a sessão "
+             "inteira."),
         ]),
         ("espaco", 1),
     ],
