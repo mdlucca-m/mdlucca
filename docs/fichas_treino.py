@@ -215,7 +215,11 @@ def montar(f):
     dados = [[Paragraph(c, CAB) for c in f["aquecimento_cab"]]]
     for linha in f["aquecimento"]:
         dados.append([Paragraph(x, CEL) for x in linha])
-    h.append(tabela(dados, [LARGURA * 0.56, LARGURA * 0.22, LARGURA * 0.22],
+    # As três colunas do aquecimento são 56/22/22 por padrão. Uma ficha cujo
+    # texto esteja na coluna do meio pode redistribuir com "aquecimento_larguras"
+    # (frações que somam 1).
+    fr = f.get("aquecimento_larguras", [0.56, 0.22, 0.22])
+    h.append(tabela(dados, [LARGURA * x for x in fr],
                     [("ROWBACKGROUNDS", (0, 1), (-1, -1),
                       [colors.white, colors.HexColor("#F4F7FA")])]))
     h.append(Spacer(1, 11))

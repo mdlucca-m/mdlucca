@@ -4224,6 +4224,135 @@ DA_ATIVACAO_A_FORCA = {
     ],
 }
 
+
+
+GERAL_POR_POSICAO = {
+    "arquivo": "ELASE-geral-e-por-posicao.pdf",
+    "meta_titulo": "ELASE - Geral e por posicao",
+    "meta_assunto": "20 min de preparacao geral e 45 min de sessao segmentada por posicao",
+    "titulo": "Geral e por posição",
+    "titulo_verso": "O bloco 2, posição por posição",
+    "protocolo": "20 min de preparação para todos &nbsp;&middot;&nbsp; 45 min de "
+                 "sessão, com o bloco 2 específico da posição",
+    "rotulo_carga": "CARGA",
+    "larguras": [190, 50, 46, 44],
+    "numerar": False,
+    "abertura":
+        "<b>Blocos de 3 papéis</b> — neuromuscular, velocidade/agilidade e "
+        "pliometria — <b>e a força pura no fim</b>, que é a fadiga final com o "
+        "corpo já preparado que você descreveu. O bloco 1 é igual para todos; "
+        "<b>o bloco 2 está no verso, um por posição</b>.",
+    "aquecimento_titulo": "Preparação geral — 20 minutos, todos juntos, uma volta só",
+    "aquecimento_nota": "Quinze exercícios, 40 s cada, troca imediata. É "
+                        "ativação, não treino: carga mínima.",
+    "aquecimento_cab": ["SEGMENTO", "OS TRÊS EXERCÍCIOS", "MATERIAL"],
+    "aquecimento_larguras": [0.21, 0.58, 0.21],
+    "aquecimento": [
+        ["<b>Ombro</b>", "rotação externa com band &middot; serrátil no disco "
+         "&middot; peitoral na polia", "band, disco, polia"],
+        ["<b>Joelho</b>", "agachamento unipodal no disco &middot; monster walk "
+         "&middot; extensão terminal na polia", "disco, band, polia"],
+        ["<b>Quadríceps<br/>e flexor de quadril</b>", "afundo com pé de trás no "
+         "disco &middot; step-up com band &middot; flexão de quadril na polia",
+         "disco, band, polia"],
+        ["<b>Panturrilha</b>", "panturrilha unipodal no disco &middot; saltitos "
+         "só de tornozelo &middot; flexão plantar isométrica 20 s", "disco"],
+        ["<b>Core dinâmico</b>", "Pallof antirrotação em pé &middot; prancha no "
+         "disco com toque &middot; rotação rápida na polia", "polia, disco"],
+    ],
+    "exercicios": [
+        ("1.1 Apoio unipodal no disco com perturbação",
+         "neuromuscular &middot; o colega empurra sem avisar",
+         "3 × 30 s", "segue", "corpo"),
+        ("1.2 Deslocamento com mudança de eixo",
+         "velocidade e agilidade &middot; tornozelo, joelho e quadril",
+         "3 × 1", "segue", "corpo"),
+        ("1.3 Salto com aterrissagem unipodal",
+         "pliometria &middot; 5 saltos — a aterrissagem é o exercício",
+         "3 × 5", "2 min", "corpo"),
+        ("2.1 a 2.3 — BLOCO DA SUA POSIÇÃO",
+         "os mesmos três papéis, específicos &mdash; ver o verso",
+         "3 ×", "2 min", "verso"),
+        ("3.1 Hip thrust com carga",
+         "força pura &middot; 5 fortes e rápidas na subida",
+         "4 × 5", "2,5 min", "pesada"),
+        ("3.2 Agachamento",
+         "força pura &middot; coordenação intramuscular, nada à falha",
+         "4 × 4", "3 min", "85%"),
+    ],
+    "nota_tabela":
+        "<b>Só o agachamento sai da tabela de 1RM.</b> No hip thrust, a maior "
+        "carga com que as 5 sobem <b>rápido</b> até a extensão completa — e a "
+        "última série com um pé só, que é a “dificuldade” pedida. <b>“Segue” é "
+        "sem descanso</b>. <b>65 min</b>: 20 de preparação e 45 de sessão.",
+    "verso": [
+        ("h", "Bloco 2 — três rodadas, os mesmos três papéis, por posição"),
+        ("grade", ["POSIÇÃO", "2.1 NEUROMUSCULAR", "2.2 VELOCIDADE E AGILIDADE",
+                   "2.3 PLIOMETRIA"], [
+            ["<b>Líbero</b>",
+             "prancha antirrotacional na polia em base baixa, 6 cada lado — "
+             "segurar a linha do tronco enquanto o cabo puxa",
+             "deslocamento baixo lateral com troca de direção <b>ao comando</b>, "
+             "não ao cone: 1 percurso de 15 s",
+             "6 saltos laterais baixos e rápidos, <b>base ampla na "
+             "aterrissagem</b> e contato curto com o chão"],
+            ["<b>Central</b>",
+             "antirrotação na polia <b>durante o passo cruzado</b>, 6 para cada "
+             "lado — o tronco não gira",
+             "deslocamento de bloqueio de 3 m com passo cruzado e salto no fim, "
+             "6 idas",
+             "<b>3 saltos de bloqueio seguidos</b>, sem pausa entre eles; "
+             "aterrissar nos dois pés, joelho alinhado"],
+            ["<b>Levantador</b>",
+             "antirrotação na polia <b>em apoio unipodal</b>, com giro de "
+             "tronco, 6 cada lado",
+             "corrida curta de 4 m, <b>parada brusca e giro de 180°</b>, 6 vezes "
+             "— acelerar e frear é o exercício",
+             "6 saltos com <b>rotação de 90° no ar</b> e aterrissagem parada; "
+             "é a mudança de eixo que você pediu"],
+            ["<b>Ponteiro</b>",
+             "stiff unilateral com antirrotação na polia, 6 cada lado — "
+             "posterior e tronco ao mesmo tempo",
+             "aproximação de ataque de 3 passos com <b>travagem no último</b>, "
+             "6 aproximações sem saltar",
+             "6 saltos de ataque com <b>aterrissagem unipodal alternada</b> — "
+             "o salto é fácil, a aterrissagem não"],
+            ["<b>Oposto</b>",
+             "antirrotação na polia <b>na posição de armação do braço</b>, 6 "
+             "cada lado",
+             "aproximação de fundo de 4 passos, com saída horizontal virando "
+             "vertical, 6 vezes",
+             "6 saltos de ataque com <b>rotação de tronco no ar</b> e "
+             "aterrissagem estável nos dois pés"],
+        ], [0.15, 0.28, 0.28, 0.29]),
+        ("espaco", 2),
+        ("caixa", "<b>A aterrissagem é o exercício, não o salto.</b> Em todos os "
+                  "2.3: joelho alinhado com a ponta do pé, quadril para trás, "
+                  "<b>e o salto seguinte só sai depois de a aterrissagem "
+                  "estabilizar</b>. Se o joelho entrar para dentro em qualquer "
+                  "repetição, a rodada acabou ali — é exatamente esse movimento "
+                  "que a sessão existe para evitar.", AMBAR_CLARO, AMBAR),
+        ("espaco", 2),
+        ("h", "Duas coisas sobre o desenho do dia"),
+        ("notas", [
+            ("Por que a força pura fica no fim", "Você pediu a fadiga final com "
+             "o corpo já preparado, e é isso que a ordem entrega: quando o "
+             "agachamento chega, o quadril foi ativado, o joelho estabilizado e "
+             "o sistema nervoso já passou por salto e mudança de direção. <b>Em "
+             "troca, 85% aqui é mais pesado do que 85% no começo</b> — se as 4 "
+             "repetições não saírem limpas, tire 5 kg e siga. O objetivo do "
+             "último bloco é coordenação intramuscular, não recorde."),
+            ("Só 33 contatos de salto, e isso é de propósito", "Contra as 45 a "
+             "140 de uma semana, hoje é pouco — porque o alvo não é volume de "
+             "salto, é <b>qualidade de aterrissagem</b>. Vinte aterrissagens bem "
+             "feitas valem mais que cem repetições com o joelho entrando. <b>Esta "
+             "sessão cabe em qualquer dia da semana</b>, inclusive em semana de "
+             "jogo, desde que o bloco de força saia."),
+        ]),
+        ("espaco", 1),
+    ],
+}
+
 FICHAS = {"forca": FORCA, "potencia": POTENCIA, "volei": FORCA_VOLEI,
           "onda": FORCA_ONDA, "potencia_barra": POTENCIA_BARRA,
           "registro": REGISTRO, "pliometria": PLIOMETRIA,
@@ -4247,7 +4376,8 @@ FICHAS = {"forca": FORCA, "potencia": POTENCIA, "volei": FORCA_VOLEI,
           "dia_do_jogo": DIA_DO_JOGO,
           "empurrar_saltar_puxar": EMPURRAR_SALTAR_PUXAR,
           "tres_blocos_quatro": TRES_BLOCOS_QUATRO,
-          "da_ativacao_a_forca": DA_ATIVACAO_A_FORCA}
+          "da_ativacao_a_forca": DA_ATIVACAO_A_FORCA,
+          "geral_por_posicao": GERAL_POR_POSICAO}
 
 
 def main():
