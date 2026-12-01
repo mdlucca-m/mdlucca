@@ -4362,6 +4362,284 @@ GERAL_POR_POSICAO = {
     ],
 }
 
+
+_AQ_MICRO = [
+    ["Bicicleta ou corda, mobilidade de tornozelo, quadril e torácica, "
+     "rotadores e ponte de glúteo", "12 min", "a do app"],
+    ["Rampa da primeira barra do dia", "5, 3 e 2", "não conta como série"],
+]
+
+MICRO_A = {
+    "arquivo": "ELASE-micro-A-unipodal.pdf",
+    "meta_titulo": "ELASE - Microciclo A, unipodal e antirrotacional",
+    "meta_assunto": "Primeira das tres sessoes do bloco de 24 exercicios",
+    "titulo": "A &middot; Unipodal e antirrotacional",
+    "titulo_verso": "Os combinados da sessão A",
+    "protocolo": "Sessão A de 3 &nbsp;&middot;&nbsp; uma perna só e o tronco que "
+                 "não gira &nbsp;&middot;&nbsp; 26 séries",
+    "rotulo_carga": "CARGA",
+    "larguras": [190, 50, 46, 44],
+    "abertura":
+        "<b>Os 24 exercícios que você mandou não cabem num dia</b> — em 3 séries "
+        "cada seriam mais de 70 séries. Dividi em <b>três sessões de oito</b>, "
+        "sem repetir nenhum. Esta é a <b>A</b>: tudo em apoio unipodal ou com o "
+        "tronco resistindo a girar.",
+    "aquecimento_titulo": "Aquecimento — 14 minutos, com atenção ao equilíbrio",
+    "aquecimento_nota": "Seis dos oito são em uma perna só: o tornozelo entra pronto.",
+    "aquecimento_cab": ["O QUE", "QUANTO", "OBSERVAÇÃO"],
+    "aquecimento": _AQ_MICRO,
+    "exercicios": [
+        ("Stiff unipodal com avanço na polia",
+         "unipodal &middot; antirrotacional — 6 cada lado", "3 × 6", "90 s", "média"),
+        ("Stiff unipodal no disco com mini band",
+         "unipodal &middot; band no punho — ver o verso", "3 × 6", "90 s", "leve"),
+        ("Búlgaro com antirrotacional",
+         "potência &middot; 5 cada perna, subida rápida", "4 × 5", "2 min", "média"),
+        ("Pistol com salto",
+         "velocidade &middot; 4 cada perna — regressão no verso", "3 × 4", "2 min", "corpo"),
+        ("Salto unipodal com rotação no ar",
+         "pliometria &middot; sai de um pé, cai nos dois", "3 × 5", "90 s", "corpo"),
+        ("Antirrotacional na polia alta ajoelhado",
+         "core &middot; 12 cada lado, perna contrária à frente", "3 × 12", "60 s", "média"),
+        ("Antirrotacional com subida no banco",
+         "core &middot; 8 cada lado, sobe sem girar", "3 × 8", "60 s", "média"),
+        ("Stiff com carga alta",
+         "força pura &middot; transição rápida lá embaixo", "4 × 4", "2,5 min", "80%"),
+    ],
+    "nota_tabela":
+        "<b>Só o stiff sai da tabela de 1RM.</b> Nos unipodais a carga é a maior "
+        "com que você <b>não apoia o pé de trás</b> e o quadril fica nivelado; "
+        "nos antirrotacionais, a maior com que o tronco <b>não gira nada</b>. "
+        "<b>70 a 80 minutos.</b>",
+    "caixa_duracao":
+        "<b>Versão de 55 min:</b> tire o pistol (4) e o antirrotacional no banco "
+        "(7) — ficam 20 séries. <b>Não corte o stiff final</b>: é o único "
+        "exercício de carga alta do dia, e os sete anteriores existem para "
+        "prepará-lo.",
+    "verso": [
+        ("h", "Os três que precisam de instrução"),
+        ("grade", ["EXERCÍCIO", "COMO SE FAZ", "O ERRO QUE APARECE"], [
+            ["<b>2. Stiff unipodal no disco<br/>com mini band no punho</b>",
+             "em pé numa perna sobre o disco, a mini band entre os punhos. Desce "
+             "em stiff <b>mantendo a band esticada</b> — isso obriga a adução de "
+             "ombro e trava a escápula enquanto o quadril dobra.",
+             "soltar a tensão da band na descida; o ombro sobe e vira só stiff"],
+            ["<b>4. Pistol com salto</b>",
+             "agachamento numa perna até abaixo do paralelo e <b>sobe "
+             "saltando</b>. <b>Regressão:</b> quem não faz o pistol completo faz "
+             "agachamento unipodal em caixa com salto, baixando a caixa com o tempo.",
+             "joelho entrando para dentro na aterrissagem — aqui a série acaba, "
+             "sem discussão"],
+            ["<b>7. Antirrotacional<br/>com subida no banco</b>",
+             "o cabo puxa de lado na altura do peito; você sobe no banco com uma "
+             "perna e desce, 8 vezes, <b>sem deixar o tronco girar</b> nem na "
+             "subida nem na descida.",
+             "girar o ombro para acompanhar o cabo — é o que o exercício proíbe"],
+        ], [0.26, 0.44, 0.30]),
+        ("espaco", 2),
+        ("caixa", "<b>Antirrotacional não é exercício de abdômen, é de tronco "
+                  "parado.</b> Nos três da sessão (1, 6 e 7) treina-se a "
+                  "capacidade de o tronco <b>não</b> ceder enquanto a perna "
+                  "trabalha. Se o quadril girar junto com o cabo, baixe a carga "
+                  "até ele parar: carga alta com tronco girando treina "
+                  "exatamente o oposto do que se quer.", AMBAR_CLARO, AMBAR),
+        ("espaco", 2),
+        ("h", "Como o bloco de 24 se divide"),
+        ("notas", [
+            ("As três sessões", "<b>A</b> (esta): unipodal e antirrotacional. "
+             "<b>B:</b> força pura, componente elástico e salto — agachamento, "
+             "supino, hip thrust, bloqueio, swing. <b>C:</b> tronco, puxar e "
+             "braço — pranchas, canivete, lombar, remadas, pull over e "
+             "pliometria de membros superiores. <b>Os 24 estão nas três, sem "
+             "repetição.</b>"),
+            ("Uma por dia, e A longe de B", "A e B carregam a mesma cadeia "
+             "posterior — stiff pesado aqui, agachamento e hip thrust lá. "
+             "<b>Deixe pelo menos um dia entre elas.</b> A C pode vir colada em "
+             "qualquer uma das duas."),
+        ]),
+        ("espaco", 1),
+    ],
+}
+
+MICRO_B = {
+    "arquivo": "ELASE-micro-B-forca.pdf",
+    "meta_titulo": "ELASE - Microciclo B, forca elastica e salto",
+    "meta_assunto": "Segunda das tres sessoes do bloco de 24 exercicios",
+    "titulo": "B &middot; Força, elástica e salto",
+    "titulo_verso": "A bola suíça, a transição e o salto",
+    "protocolo": "Sessão B de 3 &nbsp;&middot;&nbsp; carga alta e transição "
+                 "rápida &nbsp;&middot;&nbsp; 29 séries",
+    "rotulo_carga": "CARGA",
+    "larguras": [190, 50, 46, 44],
+    "abertura":
+        "<b>Segunda das três sessões do bloco.</b> É a sessão de carga: "
+        "agachamento, supino e hip thrust dividem o dia com salto e trabalho "
+        "elástico. <b>O fio que liga tudo é a transição</b> — descer e inverter "
+        "sem pausa no fundo, aproveitando o elástico do músculo.",
+    "aquecimento_titulo": "Aquecimento — 14 minutos, rampa obrigatória",
+    "aquecimento_nota": "Três barras pesadas hoje: a rampa não é opcional.",
+    "aquecimento_cab": ["O QUE", "QUANTO", "OBSERVAÇÃO"],
+    "aquecimento": _AQ_MICRO,
+    "exercicios": [
+        ("Agachamento profundo",
+         "força pura &middot; desce fundo, inverte sem pausa", "4 × 4", "3 min", "80%"),
+        ("Supino com barra",
+         "força pura &middot; 4 limpas, nada à falha", "4 × 4", "2,5 min", "85%"),
+        ("Hip thrust com carga",
+         "força &middot; extensão completa, subida rápida", "4 × 5", "2,5 min", "pesada"),
+        ("Salto de bloqueio por cima da bola",
+         "pliometria &middot; halteres leves — ver o verso", "4 × 4", "2 min", "leve"),
+        ("Aceleração com peso e subida no banco",
+         "velocidade &middot; 1 percurso e sobe", "4 × 1", "2 min", "leve"),
+        ("Swing com halteres e elástico",
+         "potência &middot; quadril, 8 rápidas", "3 × 8", "90 s", "média"),
+        ("Saltos unipodal e bipodal",
+         "pliometria &middot; 3 de cada, aterrissagem parada", "3 × 6", "90 s", "corpo"),
+        ("Elevação de quadril na bola com anilha",
+         "combinado &middot; sobe e lança — ver o verso", "3 × 8", "90 s", "leve"),
+    ],
+    "nota_tabela":
+        "<b>Agachamento e supino saem da tabela de 1RM.</b> No hip thrust, a "
+        "maior carga com que as 5 sobem rápido até a extensão completa; no swing "
+        "e na anilha, leve, porque ali quem manda é a velocidade. <b>75 a 85 "
+        "minutos.</b>",
+    "caixa_duracao":
+        "<b>Versão de 60 min:</b> tire a aceleração (5) e a elevação na bola (8) "
+        "— ficam 22 séries. <b>Não corte o salto de bloqueio</b>: é o exercício "
+        "mais específico do dia.",
+    "verso": [
+        ("h", "Os dois que precisam de instrução, e a transição"),
+        ("grade", ["EXERCÍCIO", "COMO SE FAZ", "O ERRO QUE APARECE"], [
+            ["<b>4. Salto de bloqueio<br/>por cima da bola suíça</b>",
+             "a bola fica <b>no chão, como obstáculo</b>: você salta de bloqueio "
+             "passando por cima dela, com halteres leves nas mãos para carregar o "
+             "braço do ataque. A bola define a altura mínima.",
+             "<b>subir em cima da bola</b> — ver a caixa abaixo"],
+            ["<b>8. Elevação de quadril<br/>na bola com anilha</b>",
+             "ombros apoiados na bola, pés no chão. Sobe o quadril até a linha do "
+             "tronco e, <b>no topo</b>, lança a anilha à frente com os dois "
+             "braços, para um colega ou para a parede.",
+             "o quadril cai quando os braços lançam; ele fica alto até a anilha sair"],
+            ["<b>1. A transição<br/>do agachamento</b>",
+             "desce controlado e <b>inverte sem pausa no fundo</b>. O ganho "
+             "elástico dura frações de segundo: parar embaixo o apaga, e é por "
+             "isso que a profundidade sozinha não basta.",
+             "descer rápido demais e quicar: a transição é rápida, a descida não"],
+        ], [0.26, 0.44, 0.30]),
+        ("espaco", 2),
+        ("caixa", "<b>Sobre a bola suíça: prescrevi-a como obstáculo no chão, não "
+                  "como apoio.</b> Saltar em cima de bola suíça é risco alto de "
+                  "queda sem ganho que o justifique — a instabilidade que ela "
+                  "acrescenta não treina nada que o salto unipodal já não treine "
+                  "melhor e em segurança. <b>Se era subir nela que você queria, "
+                  "me diga</b>: eu refaço, mas fica registrado que não recomendo.",
+                  AMBAR_CLARO, AMBAR),
+        ("espaco", 2),
+        ("h", "Duas coisas sobre a carga do dia"),
+        ("notas", [
+            ("Três barras pesadas e salto no mesmo dia", "Agachamento a 80%, "
+             "supino a 85% e hip thrust pesado já são 12 séries de carga alta. "
+             "<b>Os saltos vêm depois de propósito</b>: aproveitam o sistema "
+             "nervoso ligado pela barra. Em troca, <b>se o salto sair baixo a "
+             "série acabou</b> — salto cansado não treina salto."),
+            ("Esta e a A dividem a cadeia posterior", "Stiff pesado na A, "
+             "agachamento e hip thrust aqui. <b>Pelo menos um dia entre as "
+             "duas.</b> A C pode vir colada a qualquer uma."),
+        ]),
+        ("espaco", 1),
+    ],
+}
+
+MICRO_C = {
+    "arquivo": "ELASE-micro-C-tronco.pdf",
+    "meta_titulo": "ELASE - Microciclo C, tronco puxar e braco",
+    "meta_assunto": "Terceira das tres sessoes do bloco de 24 exercicios",
+    "titulo": "C &middot; Tronco, puxar e braço",
+    "titulo_verso": "Os combinados da sessão C",
+    "protocolo": "Sessão C de 3 &nbsp;&middot;&nbsp; tronco, puxar e membros "
+                 "superiores &nbsp;&middot;&nbsp; 24 séries",
+    "rotulo_carga": "CARGA",
+    "larguras": [190, 50, 46, 44],
+    "abertura":
+        "<b>Terceira das três sessões do bloco</b>, e a mais leve de carga. "
+        "<b>Ela pode vir colada à A ou à B</b>, porque quase não toca a cadeia "
+        "posterior pesada. O último exercício é <b>específico dos "
+        "levantadores</b> — os outros fazem igual, com carga menor.",
+    "aquecimento_titulo": "Aquecimento — 12 minutos, ombro em primeiro lugar",
+    "aquecimento_nota": "Seis dos oito passam pelo ombro ou pela escápula.",
+    "aquecimento_cab": ["O QUE", "QUANTO", "OBSERVAÇÃO"],
+    "aquecimento": _AQ_MICRO,
+    "exercicios": [
+        ("Prancha dinâmica com remada",
+         "core &middot; 8 cada braço, quadril parado", "3 × 8", "60 s", "leve"),
+        ("Prancha lateral com flexão e remada",
+         "core &middot; 8 cada lado — ver o verso", "3 × 8", "60 s", "leve"),
+        ("Abdominal canivete no espaldar",
+         "core &middot; 10, desce no controle", "3 × 10", "60 s", "corpo"),
+        ("Extensão lombar no banco",
+         "posterior &middot; 12, sem passar da linha do tronco", "3 × 12", "60 s", "corpo"),
+        ("Remada em 3 apoios com troca de mão",
+         "puxar &middot; 8 cada braço — ver o verso", "3 × 8", "90 s", "média"),
+        ("Pull over com tríceps testa",
+         "potência &middot; 8, muda a base das pernas", "3 × 8", "90 s", "média"),
+        ("Pliometria de braço com halteres",
+         "pliometria &middot; 6, muda o eixo a cada série", "3 × 6", "90 s", "leve"),
+        ("Afundo na polia com remada e desenv.",
+         "LEVANTADORES &middot; 6 cada lado — ver o verso", "3 × 6", "90 s", "média"),
+    ],
+    "nota_tabela":
+        "<b>Nenhum dos oito sai da tabela de 1RM</b>, e nem deveria: em combinado "
+        "e em core quem manda é o <b>elo mais fraco</b> — a carga certa é a maior "
+        "com que o quadril não cai e o tronco não gira. <b>55 a 65 minutos.</b>",
+    "caixa_duracao":
+        "<b>Versão de 45 min:</b> tire a extensão lombar (4) e o pull over (6) — "
+        "ficam 18 séries. <b>O exercício 8 é dos levantadores</b>: os demais "
+        "fazem com carga menor, ou trocam por uma série a mais de remada em 3 "
+        "apoios.",
+    "verso": [
+        ("h", "Os três que precisam de instrução"),
+        ("grade", ["EXERCÍCIO", "COMO SE FAZ", "O ERRO QUE APARECE"], [
+            ["<b>2. Prancha lateral com<br/>flexão de quadril e remada</b>",
+             "prancha lateral no antebraço; a perna de cima <b>flexiona o quadril "
+             "à frente</b> e volta, e ao mesmo tempo a mão livre faz uma remada "
+             "fechada na polia baixa. Oito ciclos, depois troca.",
+             "o quadril de baixo cai quando o braço puxa — se cair, acabou a série"],
+            ["<b>5. Remada em 3 apoios<br/>com troca de mão</b>",
+             "uma mão e os dois pés no chão, joelhos flexionados e quadril baixo. "
+             "Rema com a mão livre 8 vezes, <b>apoia, troca de mão sem levantar o "
+             "quadril</b> e faz mais 8.",
+             "girar o tronco para puxar. Os dois ombros na mesma linha o tempo todo"],
+            ["<b>8. Afundo na polia com<br/>remada e desenvolvimento</b>",
+             "<b>Levantadores.</b> Em afundo com o cabo à frente: puxa a remada "
+             "unilateral, volta, e no mesmo apoio faz um desenvolvimento "
+             "unilateral com halter do outro lado. 6 ciclos, troca perna e braço.",
+             "sair do afundo entre a remada e o desenvolvimento — a perna fica "
+             "parada o ciclo inteiro"],
+        ], [0.26, 0.44, 0.30]),
+        ("espaco", 2),
+        ("caixa", "<b>Por que o afundo combinado é dos levantadores.</b> O gesto "
+                  "do levantamento é um apoio baixo e estável enquanto os dois "
+                  "braços fazem coisas diferentes acima da cabeça — puxar de um "
+                  "lado e empurrar do outro, sem a perna se mexer. É o exercício "
+                  "mais parecido com isso na pasta. <b>Os outros podem fazer</b>, "
+                  "com carga menor: ninguém perde por treinar dissociação.",
+                  VERDE_CLARO, VERDE),
+        ("espaco", 2),
+        ("h", "Onde esta sessão entra na semana"),
+        ("notas", [
+            ("É a que encaixa em qualquer lugar", "Quase não toca a cadeia "
+             "posterior pesada, então <b>pode vir no dia seguinte à A ou à B</b>, "
+             "ou no mesmo dia de quadra pesada. É também a única das três que "
+             "cabe numa semana de jogo sem ajuste."),
+            ("Core não vai à falha", "Nos quatro primeiros a série acaba "
+             "<b>quando a postura cede</b>, não quando queima: prancha com o "
+             "quadril caindo e canivete com a lombar arredondando não treinam o "
+             "que deveriam. Oito boas valem mais que quinze ruins."),
+        ]),
+        ("espaco", 1),
+    ],
+}
+
 FICHAS = {"forca": FORCA, "potencia": POTENCIA, "volei": FORCA_VOLEI,
           "onda": FORCA_ONDA, "potencia_barra": POTENCIA_BARRA,
           "registro": REGISTRO, "pliometria": PLIOMETRIA,
@@ -4386,7 +4664,8 @@ FICHAS = {"forca": FORCA, "potencia": POTENCIA, "volei": FORCA_VOLEI,
           "empurrar_saltar_puxar": EMPURRAR_SALTAR_PUXAR,
           "tres_blocos_quatro": TRES_BLOCOS_QUATRO,
           "da_ativacao_a_forca": DA_ATIVACAO_A_FORCA,
-          "geral_por_posicao": GERAL_POR_POSICAO}
+          "geral_por_posicao": GERAL_POR_POSICAO,
+          "micro_a": MICRO_A, "micro_b": MICRO_B, "micro_c": MICRO_C}
 
 
 def main():
