@@ -2693,12 +2693,12 @@ PRE_COMPETICAO = {
         ["Bicicleta leve e mobilidade de torácica e ombro", "6 min",
          "a do app, sem cansar"],
         ["Rotadores externos e Y-T-W com elástico", "2 × 12", "leve, acorda o manguito"],
-        ["3 arremessos leves e 3 flexões normais", "1 série", "sobe o ritmo e para"],
+        ["3 arremessos leves de bola e 3 flexões normais", "1 série", "sobe o ritmo e para"],
     ],
     "exercicios": [
-        ("Arremesso de medicine ball acima da cabeça",
-         "explosivo &middot; o padrão do saque — longe, não alto",
-         "3 × 4", "2 min", "3 kg"),
+        ("Arremesso de bola na parede",
+         "explosivo &middot; o padrão do saque — forte, não alto",
+         "3 × 4", "2 min", "bola"),
         ("Supino saindo do peito",
          "explosivo &middot; barra PARADA no peito, sem quique",
          "3 × 3", "2,5 min", "50%"),
@@ -2747,9 +2747,11 @@ PRE_COMPETICAO = {
         ("espaco", 3),
         ("h", "Os exercícios"),
         ("notas", [
-            ("Arremesso acima da cabeça", "Os dois braços, bola atrás da nuca, e o "
-             "arremesso sai do tronco inteiro. <b>Para a frente e para longe, não "
-             "para cima.</b> Quatro arremessos por série, cada um com intenção "
+            ("Arremesso acima da cabeça", "<b>Sem medicine ball, é bola de "
+             "vôlei na parede.</b> Os dois braços, bola atrás da nuca, e o "
+             "arremesso sai do tronco inteiro. Como ela pesa 270 g e não 3 kg, "
+             "o que conta é a <b>velocidade de saída</b>, não a distância. "
+             "Quatro por série, cada um com intenção "
              "máxima — e entre eles, tempo para pegar a bola sem pressa."),
             ("Supino saindo do peito", "<b>A barra para no peito de verdade</b>, "
              "sem quique, e sai o mais rápido possível. A 50% a barra parece "
@@ -3757,8 +3759,8 @@ DIA_DO_JOGO = {
     "meta_assunto": "Potencia de inferiores e superiores no dia, sem medicine ball",
     "titulo": "No dia do jogo",
     "titulo_verso": "A hora certa é tudo nesta ficha",
-    "protocolo": "Sábado, 21/11 &nbsp;&middot;&nbsp; potência de pernas e braço "
-                 "&nbsp;&middot;&nbsp; 12 séries, 30 minutos",
+    "protocolo": "Potência de pernas e braço &nbsp;&middot;&nbsp; 12 séries, 30 "
+                 "minutos &nbsp;&middot;&nbsp; serve em qualquer dia de jogo",
     "rotulo_carga": "CARGA",
     "larguras": [196, 48, 44, 44],
     "abertura":
