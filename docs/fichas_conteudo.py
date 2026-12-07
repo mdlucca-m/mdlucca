@@ -2064,9 +2064,9 @@ FORCA_90_95 = {
         ("Salto de ataque com aproximação",
          "específico &middot; expressão — aproximação completa",
          "4 × 3", "2 min", "máximo"),
-        ("Arremesso de medicine ball",
-         "específico &middot; acima da cabeça, com os dois braços",
-         "3 × 4", "60 s", "3 kg"),
+        ("Push press leve",
+         "específico &middot; acima da cabeça, a barra sai rápido",
+         "3 × 4", "60 s", "45%"),
     ],
     "nota_tabela":
         "<b>A carga sobe dentro da faixa, série a série:</b> 1ª com 3 repetições a "
@@ -2549,22 +2549,22 @@ AGILIDADE_POSICAO = {
         "diferente para cada posição — o seu está no verso, e ele sai do que a "
         "sua posição realmente faz em quadra.",
     "aquecimento_titulo": "Aquecimento — ombro e tornozelo antes de tudo",
-    "aquecimento_nota": "Arremesso e mudança de direção com o corpo frio é onde "
+    "aquecimento_nota": "Barra acima da cabeça e mudança de direção com o corpo frio é onde "
                         "ombro e tornozelo se machucam. Aqui o aquecimento não é "
                         "formalidade.",
     "aquecimento_cab": ["O QUE", "QUANTO", "OBSERVAÇÃO"],
     "aquecimento": [
         ["Corrida leve, deslocamento lateral e de costas", "6 min",
          "nos três sentidos, sem cansar"],
-        ["Rotadores externos e Y-T-W com elástico", "2 × 12", "o ombro vai arremessar"],
-        ["Saltinhos, mudanças de direção curtas e 3 arremessos leves", "5 min",
+        ["Rotadores externos e Y-T-W com elástico", "2 × 12", "o ombro vai acelerar"],
+        ["Saltinhos, mudanças de direção curtas e barra vazia acima da cabeça", "5 min",
          "sobe o ritmo até o do treino"],
     ],
     "exercicios": [
-        ("Arremesso de medicine ball acima da cabeça",
-         "potência &middot; braço — o padrão do saque",
-         "4 × 5", "90 s", "3 kg"),
-        ("Arremesso rotacional na parede",
+        ("Push press leve",
+         "potência &middot; braço — a cadeia inteira do saque",
+         "4 × 5", "90 s", "45%"),
+        ("Rotação rápida no cabo",
          "potência &middot; tronco para o braço — 5 de CADA lado",
          "4 × 5", "90 s", "3 kg"),
         ("Flexão explosiva com batida de mão",
@@ -2585,13 +2585,13 @@ AGILIDADE_POSICAO = {
     ],
     "nota_tabela":
         "<b>Os seis primeiros são iguais para o elenco inteiro; o sétimo é o seu.</b> "
-        "Anote a carga do medicine ball e, no circuito, <b>quanto tempo levou cada "
+        "Anote a carga do push press e, no circuito, <b>quanto tempo levou cada "
         "passagem</b> — é o único número desta folha que mede agilidade. Se a "
         "quarta passagem estiver mais lenta que a primeira, o treino de agilidade "
         "acabou ali, mesmo que falte série.",
     "caixa_duracao":
         "<b>Duração prevista: 50 a 65 minutos</b> — 26 séries, quase todas curtas. "
-        "<b>A pausa é a prescrição:</b> 90 s nos arremessos e 2 min no circuito "
+        "<b>A pausa é a prescrição:</b> 90 s no push press e 2 min no circuito "
         "não são folga, são o que mantém a velocidade da próxima repetição. Com "
         "menos de 45 minutos, corte a escada e a bola na parede — nunca o "
         "circuito.",
@@ -2635,8 +2635,8 @@ AGILIDADE_POSICAO = {
         ("espaco", 3),
         ("h", "Os seis de todo mundo"),
         ("notas", [
-            ("Os dois arremessos", "<b>Acima da cabeça:</b> os dois braços, bola "
-             "atrás da nuca, e o arremesso sai do tronco inteiro — joga para a "
+            ("Os dois de braço", "<b>Push press:</b> a barra sai do peito com "
+             "ajuda da perna e o movimento sai do corpo inteiro — acelera para a "
              "frente e para longe, não para cima. <b>Rotacional:</b> de lado para "
              "a parede, pé de trás gira, quadril puxa o tronco e o braço vai "
              "junto. É o padrão do ataque sem a bola de verdade — e é o que mais "
@@ -2686,19 +2686,19 @@ PRE_COMPETICAO = {
         "não conheça.</b> Se no dia seguinte houver dor muscular nova, a dose "
         "estava errada — e o jogo paga.",
     "aquecimento_titulo": "Aquecimento — curto, porque a sessão também é",
-    "aquecimento_nota": "O ombro vai arremessar e empurrar rápido. Ele entra "
-                        "pronto, não aquecendo no primeiro arremesso.",
+    "aquecimento_nota": "O ombro vai empurrar rápido acima da cabeça. Ele entra "
+                        "pronto, não aquecendo na primeira série.",
     "aquecimento_cab": ["O QUE", "QUANTO", "OBSERVAÇÃO"],
     "aquecimento": [
         ["Bicicleta leve e mobilidade de torácica e ombro", "6 min",
          "a do app, sem cansar"],
         ["Rotadores externos e Y-T-W com elástico", "2 × 12", "leve, acorda o manguito"],
-        ["3 arremessos leves de bola e 3 flexões normais", "1 série", "sobe o ritmo e para"],
+        ["Barra vazia acima da cabeça e 3 flexões normais", "1 série", "sobe o ritmo e para"],
     ],
     "exercicios": [
-        ("Arremesso de bola na parede",
-         "explosivo &middot; o padrão do saque — forte, não alto",
-         "3 × 4", "2 min", "bola"),
+        ("Push press leve",
+         "explosivo &middot; a cadeia do saque — a barra tem de voar",
+         "3 × 4", "2 min", "45%"),
         ("Supino saindo do peito",
          "explosivo &middot; barra PARADA no peito, sem quique",
          "3 × 3", "2,5 min", "50%"),
@@ -2713,8 +2713,9 @@ PRE_COMPETICAO = {
          "2 × 6", "60 s", "leve"),
     ],
     "nota_tabela":
-        "Só o supino sai do seu 1RM, e a <b>50%</b> — metade, de propósito: a "
-        "barra tem de voar. <b>Anote a carga, mas não tente subir nenhuma hoje.</b> "
+        "O supino e o push press saem do seu 1RM, a <b>50%</b> e <b>45%</b> — "
+        "metade, de propósito: a barra tem de voar. <b>Anote as cargas, mas não "
+        "tente subir nenhuma hoje.</b> "
         "Esta é a sessão em que repetir a carga da semana passada é o resultado "
         "certo, e bater recorde é o resultado errado.",
     "caixa_duracao":
@@ -2747,11 +2748,11 @@ PRE_COMPETICAO = {
         ("espaco", 3),
         ("h", "Os exercícios"),
         ("notas", [
-            ("Arremesso acima da cabeça", "<b>Sem medicine ball, é bola de "
-             "vôlei na parede.</b> Os dois braços, bola atrás da nuca, e o "
-             "arremesso sai do tronco inteiro. Como ela pesa 270 g e não 3 kg, "
-             "o que conta é a <b>velocidade de saída</b>, não a distância. "
-             "Quatro por série, cada um com intenção "
+            ("Push press leve", "<b>Entrou no lugar do arremesso, porque não "
+             "há o que soltar.</b> A barra sai do peito com ajuda da perna e "
+             "sobe acima da cabeça: a cadeia é a mesma do saque — perna, tronco, "
+             "braço. A 45% ela tem de <b>subir rápido</b>; se subir devagar, "
+             "está pesada. Quatro por série, cada uma com intenção "
              "máxima — e entre eles, tempo para pegar a bola sem pressa."),
             ("Supino saindo do peito", "<b>A barra para no peito de verdade</b>, "
              "sem quique, e sai o mais rápido possível. A 50% a barra parece "
@@ -2961,7 +2962,7 @@ TRES_DIAS = {
              "é a última carga que dá tempo de ir embora. A 80% em 3 repetições, "
              "a fadiga some em ~48 h"],
             ["<b>Quinta 12/11</b><br/>D-2",
-             "<b>nada</b>, ou só os dois arremessos de medicine ball",
+             "<b>nada</b>, ou só mobilidade e os rotadores com elástico",
              "o corpo já não ganha nada aqui — só pode perder. Quadra normal, "
              "sala fechada"],
             ["<b>Sexta 13/11</b><br/>D-1",
@@ -3772,7 +3773,7 @@ DIA_DO_JOGO = {
         "traz as quatro janelas; <b>ache a sua antes de começar.</b>",
     "aquecimento_titulo": "Aquecimento — oito minutos, e nem um a mais",
     "aquecimento_nota": "Hoje o aquecimento não é preparação para treinar: é "
-                        "preparação para saltar e arremessar rápido meia hora "
+                        "preparação para saltar e empurrar rápido meia hora "
                         "depois. Nada de alongamento estático longo.",
     "aquecimento_cab": ["O QUE", "QUANTO", "OBSERVAÇÃO"],
     "aquecimento": [
@@ -3788,9 +3789,9 @@ DIA_DO_JOGO = {
         ("Salto de ataque com aproximação",
          "potência &middot; perna — aproximação inteira, máximo",
          "2 × 3", "2 min", "corpo"),
-        ("Arremesso de bola na parede",
-         "potência &middot; braço — as duas mãos, acima da cabeça",
-         "3 × 4", "2 min", "bola"),
+        ("Push press leve",
+         "potência &middot; braço — a barra sai rápido do peito",
+         "3 × 4", "2 min", "40%"),
         ("Supino saindo do peito",
          "potência &middot; braço — barra PARADA no peito, sem quique",
          "2 × 3", "2,5 min", "50%"),
@@ -3799,13 +3800,13 @@ DIA_DO_JOGO = {
          "2 × 6", "60 s", "leve"),
     ],
     "nota_tabela":
-        "<b>Só o supino sai do seu 1RM, e o agachamento com salto</b> — os dois "
-        "nas porcentagens mais baixas da pasta, 50% e 20%, de propósito: hoje a "
-        "barra tem de voar, e não se tenta subir carga nenhuma. <b>Sem medicine "
-        "ball, o arremesso é com bola de vôlei na parede</b> — as duas mãos "
-        "acima da cabeça, o mais forte que der; como ela pesa 270 g e não 3 kg, "
-        "o que conta aqui não é a distância, é a <b>velocidade de saída</b>. São "
-        "<b>15 contatos de salto</b> no total, contra as 45 a 140 de uma semana.",
+        "<b>Supino, push press e agachamento com salto saem do seu 1RM</b> — os "
+        "três nas porcentagens mais baixas da pasta, 50%, 40% e 20%: hoje a "
+        "barra tem de voar, e não se tenta subir carga nenhuma. <b>O push press "
+        "entrou no lugar do arremesso</b>, porque aqui não há como soltar nada: "
+        "a 40% a barra sobe rápida e a cadeia é a mesma do saque — perna, tronco "
+        "e braço. São <b>15 contatos de salto</b> no total, contra as 45 a 140 "
+        "de uma semana.",
     "caixa_duracao":
         "<b>Duração prevista: 30 minutos, e é para acabar cedo.</b> O erro desta "
         "ficha nunca é fazer de menos: é achar pouco e acrescentar. <b>Nenhuma "
@@ -3851,14 +3852,14 @@ DIA_DO_JOGO = {
              "mais como ir embora antes do jogo. Repetir a carga da semana "
              "passada é o resultado certo; bater recorde hoje é o resultado "
              "errado."),
-            ("O arremesso sem medicine ball", "A bola de vôlei na parede faz o "
-             "mesmo padrão com 270 g em vez de 3 kg: perde força, ganha "
-             "velocidade — <b>o que, no dia do jogo, é a troca certa</b>. Duas "
-             "alternativas valem igual: <b>8 a 10 saques de potência na "
-             "quadra</b>, que é literalmente o movimento da partida, ou "
-             "<b>3 × 4 flexões explosivas com batida de mão</b> para quem quiser "
-             "mais força e menos padrão de saque. Escolha uma das três, não "
-             "duas."),
+            ("Sem arremesso, o que sobra", "Arremessar seria o ideal, porque "
+             "ao soltar o objeto o braço acelera até o fim e não precisa frear. "
+             "<b>Como não há o que soltar, o push press é o mais próximo:</b> a "
+             "40% a barra voa, e a cadeia é a mesma do saque — perna, tronco, "
+             "braço. Duas alternativas valem igual: <b>8 a 10 saques de potência "
+             "na quadra</b>, que é literalmente o movimento da partida, ou "
+             "<b>3 × 4 flexões explosivas com batida de mão</b>. Escolha uma das "
+             "três, não duas."),
             ("Não é a ficha Pré-competição", "Aquela é de <b>superiores e 1 a 2 "
              "dias antes</b>, com 13 séries. Esta é <b>no dia</b>, tem pernas e "
              "é mais curta. <b>As duas não se somam:</b> se a "
@@ -4151,7 +4152,7 @@ DA_ATIVACAO_A_FORCA = {
          "4 × 5", "segue", "leve"),
         ("B3. Agachamento com salto com peso", "potência &middot; a barra decide a série",
          "4 × 4", "segue", "25%"),
-        ("B4. Arremesso de bola na parede", "velocidade &middot; braço, as duas mãos",
+        ("B4. Push press leve", "velocidade &middot; braço, a barra sai rápido",
          "4 × 5", "2,5 min", "bola"),
         ("C1. Agachamento", "força pura &middot; 80%, e não 88% — ver o verso",
          "4 × 4", "segue", "80%"),
@@ -4163,8 +4164,8 @@ DA_ATIVACAO_A_FORCA = {
          "4 × 4", "3 min", "corpo"),
     ],
     "nota_tabela":
-        "<b>Agachamento, supino e remada curvada saem da tabela de 1RM; a carga "
-        "dos outros nove está no verso.</b> <b>“Segue” é sem descanso</b> — o "
+        "<b>Agachamento, supino, remada curvada e push press saem da tabela de "
+        "1RM; a carga dos outros oito está no verso.</b> <b>“Segue” é sem descanso</b> — o "
         "relógio só anda no quarto de cada bloco. <b>75 a 85 min, 92 contatos "
         "de salto</b>: uma sessão dessas por semana. <b>Versão de 60 min:</b> "
         "3 rodadas em B e C.",
@@ -4498,7 +4499,7 @@ MICRO_B = {
         ("Saltos unipodal e bipodal",
          "pliometria &middot; 3 de cada, aterrissagem parada", "3 × 6", "90 s", "corpo"),
         ("Elevação de quadril na bola com anilha",
-         "combinado &middot; sobe e lança — ver o verso", "3 × 8", "90 s", "leve"),
+         "combinado &middot; sobe e empurra — ver o verso", "3 × 8", "90 s", "leve"),
     ],
     "nota_tabela":
         "<b>Agachamento e supino saem da tabela de 1RM.</b> No hip thrust, a "
@@ -4519,9 +4520,9 @@ MICRO_B = {
              "<b>subir em cima da bola</b> — ver a caixa abaixo"],
             ["<b>8. Elevação de quadril<br/>na bola com anilha</b>",
              "ombros apoiados na bola, pés no chão. Sobe o quadril até a linha do "
-             "tronco e, <b>no topo</b>, lança a anilha à frente com os dois "
-             "braços, para um colega ou para a parede.",
-             "o quadril cai quando os braços lançam; ele fica alto até a anilha sair"],
+             "tronco e, <b>no topo</b>, empurra a anilha à frente com os dois "
+             "braços o mais rápido que der, <b>sem soltar</b>, e traz de volta.",
+             "o quadril cai quando os braços empurram; ele fica alto o tempo todo"],
             ["<b>1. A transição<br/>do agachamento</b>",
              "desce controlado e <b>inverte sem pausa no fundo</b>. O ganho "
              "elástico dura frações de segundo: parar embaixo o apaga, e é por "
@@ -4584,8 +4585,8 @@ MICRO_C = {
          "puxar &middot; 8 cada braço — ver o verso", "3 × 8", "90 s", "média"),
         ("Pull over com tríceps testa",
          "potência &middot; 8, muda a base das pernas", "3 × 8", "90 s", "média"),
-        ("Pliometria de braço com halteres",
-         "pliometria &middot; 6, muda o eixo a cada série", "3 × 6", "90 s", "leve"),
+        ("Flexão explosiva com batida de mão",
+         "pliometria &middot; 6, as mãos saem do chão", "3 × 6", "90 s", "corpo"),
         ("Afundo na polia com remada e desenv.",
          "LEVANTADORES &middot; 6 cada lado — ver o verso", "3 × 6", "90 s", "média"),
     ],
@@ -4719,8 +4720,8 @@ ESTAB_ACEL_LEVANTAR = {
              "deslocamento de bloqueio de 3 m com passo cruzado, 6 idas",
              "<b>duas séries de 3 saltos de bloqueio seguidos</b> por cima da "
              "bola, sem pausa dentro de cada três",
-             "6 arremessos de braço <b>acima da cabeça</b> com halteres leves — "
-             "o gesto do bloqueio"],
+             "6 acelerações de braço com elástico <b>acima da cabeça</b> — o "
+             "gesto do bloqueio"],
             ["<b>Levantador</b>",
              "búlgaro com antirrotacional, 5 cada perna",
              "corrida curta de 4 m com <b>parada brusca e giro de 180°</b>, 6 "
@@ -4730,14 +4731,14 @@ ESTAB_ACEL_LEVANTAR = {
              "aproximação de ataque de 3 passos com <b>travagem no último</b>, "
              "6 aproximações sem saltar",
              "6 saltos de ataque com <b>aterrissagem unipodal alternada</b>",
-             "6 arremessos de braço na <b>diagonal alta</b> com halteres leves"],
+             "6 acelerações de braço com elástico na <b>diagonal alta</b>"],
             ["<b>Oposto</b>",
              "aproximação de fundo de 4 passos, saída horizontal virando "
              "vertical, 6 vezes",
              "6 saltos de ataque com <b>rotação de tronco no ar</b> e "
              "aterrissagem nos dois pés",
-             "6 arremessos na diagonal alta, com halter <b>um pouco mais "
-             "pesado</b> que o do ponteiro"],
+             "6 acelerações na diagonal alta, com elástico <b>mais forte</b> "
+             "que o do ponteiro"],
         ], [0.14, 0.29, 0.29, 0.28]),
         ("espaco", 2),
         ("caixa", "<b>A carga dos que não têm tabela.</b> <b>Antirrotacionais "
@@ -4746,7 +4747,7 @@ ESTAB_ACEL_LEVANTAR = {
                   "a mini band entre os punhos fica <b>esticada o tempo todo</b>, "
                   "o que trava a escápula enquanto o quadril dobra. <b>B1 hip "
                   "thrust:</b> a maior com que as 5 sobem rápido até a extensão "
-                  "completa, e na última rodada com um pé só. <b>Arremessos e "
+                  "completa, e na última rodada com um pé só. <b>Elástico e "
                   "saltos:</b> leve — ali quem manda é a velocidade. <b>C4:</b> "
                   "a maior com que o tronco fica parado nas 8.",
                   VERDE_CLARO, VERDE),
