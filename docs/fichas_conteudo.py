@@ -4774,6 +4774,120 @@ ESTAB_ACEL_LEVANTAR = {
     ],
 }
 
+
+VESPERA_CORPO_TODO = {
+    "arquivo": "ELASE-vespera-corpo-todo.pdf",
+    "meta_titulo": "ELASE - Vespera, corpo todo",
+    "meta_assunto": "Potencia e pliometria de corpo inteiro na vespera do jogo",
+    "titulo": "Véspera, corpo todo",
+    "titulo_verso": "Os combinados e as regras da véspera",
+    "protocolo": "Véspera do jogo &nbsp;&middot;&nbsp; potência e pliometria de "
+                 "corpo inteiro &nbsp;&middot;&nbsp; 18 séries, 45 minutos",
+    "rotulo_carga": "CARGA",
+    "larguras": [190, 50, 46, 44],
+    "abertura":
+        "<b>A lista está certa para a véspera; o que faz dela uma véspera é a "
+        "dose.</b> Nenhuma série vai à falha, nenhuma carga é alta e a barra "
+        "fixa <b>não vai ao máximo</b>. São 18 séries contra as 13 da "
+        "<i>Pré-competição</i> — é mais porque é corpo todo em vez de só "
+        "superiores. <b>As duas não se somam:</b> hoje é esta ou aquela.",
+    "aquecimento_titulo": "Aquecimento — 10 minutos, e hoje o clean manda",
+    "aquecimento_nota": "Dois dos sete exercícios são clean. A rampa com halteres "
+                        "vazios ou leves não é opcional.",
+    "aquecimento_cab": ["O QUE", "QUANTO", "OBSERVAÇÃO"],
+    "aquecimento": [
+        ["Bicicleta ou corda, mobilidade de torácica, ombro e quadril",
+         "7 min", "a do app, sem cansar"],
+        ["Clean com halteres leves, um braço de cada vez", "5 cada braço",
+         "o padrão antes da carga"],
+    ],
+    "exercicios": [
+        ("Clean unilateral com halteres",
+         "potência &middot; 3 cada braço — ver o verso",
+         "3 × 3", "2 min", "média"),
+        ("Antirrotacional explosivo na polia",
+         "potência &middot; 6 cada lado, solta rápido e segura",
+         "2 × 6", "90 s", "média"),
+        ("Stiff unipodal com remada",
+         "unipodal &middot; 6 cada lado — ver o verso",
+         "2 × 6", "90 s", "leve"),
+        ("Afundo com clean",
+         "potência &middot; 3 cada perna — ver o verso",
+         "3 × 3", "2 min", "leve"),
+        ("Remada curvada",
+         "puxar &middot; 4 rápidas, tronco parado",
+         "3 × 4", "2 min", "60%"),
+        ("Barra fixa",
+         "puxar &middot; METADE do seu máximo — ver a caixa",
+         "2 × ½", "2 min", "corpo"),
+        ("Salto de bloqueio com aterrissagem",
+         "pliometria &middot; 4 saltos, 12 contatos no dia",
+         "3 × 4", "90 s", "corpo"),
+    ],
+    "nota_tabela":
+        "<b>Só a remada curvada sai da tabela de 1RM</b>, e a 60% — leve de "
+        "propósito. Nos outros a carga é a maior com que o movimento sai "
+        "<b>rápido</b>: se desacelerou, está pesado. <b>Nenhuma série vai à "
+        "falha hoje</b>, nem perto dela.",
+    "caixa_duracao":
+        "<b>45 minutos, 18 séries, e é para acabar cedo.</b> <b>Se o treino de "
+        "quadra de hoje foi pesado, faça só os exercícios 1, 5 e 7, em 2 séries "
+        "cada</b> — 6 séries, 20 minutos. Entre a sala e a quadra na véspera, "
+        "quem decide é a quadra.",
+    "verso": [
+        ("h", "Os três combinados, movimento por movimento"),
+        ("grade", ["EXERCÍCIO", "COMO SE FAZ", "O ERRO QUE APARECE"], [
+            ["<b>1. Clean unilateral<br/>com halteres</b>",
+             "o halter entre os pés, um braço só. Dobra o quadril, puxa o halter "
+             "colado ao corpo e <b>vira o punho para receber no ombro</b>, com o "
+             "joelho cedendo um pouco. Três de um braço, depois o outro.",
+             "puxar com o braço. A perna e o quadril é que lançam o halter; o "
+             "braço só guia e recebe"],
+            ["<b>3. Stiff unipodal<br/>com remada</b>",
+             "em pé numa perna, tronco até perto do paralelo, perna livre "
+             "estendida atrás. <b>Sem sair dessa posição</b>, rema o halter até "
+             "perto do umbigo, 6 vezes. Depois troca.",
+             "apoiar o pé de trás para equilibrar, ou subir o tronco entre uma "
+             "remada e outra"],
+            ["<b>4. Afundo com clean</b>",
+             "um halter em cada mão. Afundo à frente, volta ao centro, e no "
+             "centro <b>faz o clean dos dois halteres ao ombro</b>. Isso é um "
+             "ciclo. Três de uma perna, três da outra.",
+             "fazer o clean ainda dentro do afundo — a perna volta ao centro "
+             "antes de o halter subir"],
+        ], [0.24, 0.46, 0.30]),
+        ("espaco", 2),
+        ("caixa", "<b>Dois avisos que valem mais que a ficha inteira.</b> "
+                  "<b>(1) Nada de exercício novo hoje.</b> Dois dos sete são "
+                  "clean, que é o movimento mais técnico da pasta — <b>se o "
+                  "grupo não faz clean unilateral com halteres habitualmente, a "
+                  "véspera é o pior dia possível para aprender</b>: troque o 1 e "
+                  "o 4 por push press leve e afundo simples. <b>(2) A barra fixa "
+                  "não vai ao máximo.</b> Metade do que cada um faz — quem faz "
+                  "10, faz 5. Máximo na véspera cobra no ombro no dia seguinte.",
+                  AMBAR_CLARO, AMBAR),
+        ("espaco", 2),
+        ("h", "O que a véspera permite e o que não permite"),
+        ("notas", [
+            ("Permite", "Carga leve e rápida, salto em pouca quantidade e "
+             "movimento que o grupo já domina. <b>É isso que acorda o sistema "
+             "nervoso sem deixar fadiga para amanhã</b> — a fadiga de uma sessão "
+             "assim some em poucas horas."),
+            ("Não permite", "<b>Falha, excêntrica lenta, tentativa de recorde e "
+             "exercício desconhecido.</b> Os quatro cobram entre 24 e 48 horas, "
+             "que é exatamente a janela do jogo. Se amanhã alguém acordar com "
+             "dor muscular nova, a dose de hoje estava errada — e aí o jogo paga, "
+             "não o treino."),
+            ("Esta ou a Pré-competição, nunca as duas", "A <i>Pré-competição</i> "
+             "é só de membros superiores, 13 séries. Esta é corpo todo, 18. "
+             "<b>Elas ocupam o mesmo lugar na semana</b>: escolha pelo que a "
+             "quadra pediu. Se a quadra de hoje foi de muito salto, a "
+             "<i>Pré-competição</i> é a melhor; se foi tática e leve, esta aqui."),
+        ]),
+        ("espaco", 1),
+    ],
+}
+
 FICHAS = {"forca": FORCA, "potencia": POTENCIA, "volei": FORCA_VOLEI,
           "onda": FORCA_ONDA, "potencia_barra": POTENCIA_BARRA,
           "registro": REGISTRO, "pliometria": PLIOMETRIA,
@@ -4800,7 +4914,8 @@ FICHAS = {"forca": FORCA, "potencia": POTENCIA, "volei": FORCA_VOLEI,
           "da_ativacao_a_forca": DA_ATIVACAO_A_FORCA,
           "geral_por_posicao": GERAL_POR_POSICAO,
           "micro_a": MICRO_A, "micro_b": MICRO_B, "micro_c": MICRO_C,
-          "estab_acel_levantar": ESTAB_ACEL_LEVANTAR}
+          "estab_acel_levantar": ESTAB_ACEL_LEVANTAR,
+          "vespera_corpo_todo": VESPERA_CORPO_TODO}
 
 
 def main():
